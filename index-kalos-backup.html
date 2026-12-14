@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Expert Reports — Clear Business Answers in Hours</title>
+  <meta name="description" content="Get professional business analysis reports on any topic for $20. Fast delivery, actionable recommendations, no subscriptions.">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #fafafa;
+    }
+    
+    .container { max-width: 800px; margin: 0 auto; padding: 2rem 1.5rem; }
+    
+    header {
+      text-align: center;
+      padding: 3rem 0 2rem;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      color: white;
+    }
+    
+    h1 { font-size: 2.2rem; margin-bottom: 0.5rem; font-weight: 700; }
+    .tagline { font-size: 1.2rem; opacity: 0.9; margin-bottom: 1.5rem; }
+    
+    .price-badge {
+      display: inline-block;
+      background: #e94560;
+      color: white;
+      padding: 0.5rem 1.5rem;
+      border-radius: 50px;
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin: 1rem 0;
+    }
+    
+    .cta-button {
+      display: inline-block;
+      background: #e94560;
+      color: white;
+      padding: 1rem 2.5rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1.1rem;
+      font-weight: 600;
+      transition: transform 0.2s, box-shadow 0.2s;
+      margin-top: 1rem;
+    }
+    
+    .cta-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(233, 69, 96, 0.4);
+    }
+    
+    section { padding: 3rem 0; }
+    
+    h2 { font-size: 1.8rem; margin-bottom: 1.5rem; color: #1a1a2e; }
+    
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin: 2rem 0;
+    }
+    
+    .feature {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    
+    .feature h3 { font-size: 1.1rem; margin-bottom: 0.5rem; color: #e94560; }
+    
+    .how-it-works ol {
+      counter-reset: step;
+      list-style: none;
+      padding-left: 0;
+    }
+    
+    .how-it-works li {
+      position: relative;
+      padding-left: 3rem;
+      margin-bottom: 1.5rem;
+    }
+    
+    .how-it-works li::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 2rem;
+      height: 2rem;
+      background: #1a1a2e;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+    }
+    
+    .order-form {
+      background: white;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+      margin: 2rem 0;
+    }
+    
+    .form-group { margin-bottom: 1.5rem; }
+    
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      color: #1a1a2e;
+    }
+    
+    input[type="text"],
+    input[type="email"],
+    textarea,
+    select {
+      width: 100%;
+      padding: 0.75rem;
+      border: 2px solid #e0e0e0;
+      border-radius: 6px;
+      font-size: 1rem;
+      font-family: inherit;
+      transition: border-color 0.2s;
+    }
+    
+    input:focus, textarea:focus, select:focus {
+      outline: none;
+      border-color: #e94560;
+    }
+    
+    textarea { resize: vertical; min-height: 120px; }
+    
+    .submit-btn {
+      width: 100%;
+      padding: 1rem;
+      background: #e94560;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    
+    .submit-btn:hover { background: #d63652; }
+    
+    .payment-info {
+      background: #f0f7ff;
+      padding: 1.5rem;
+      border-radius: 8px;
+      margin: 1.5rem 0;
+      border-left: 4px solid #1a1a2e;
+    }
+    
+    .payment-info strong { color: #1a1a2e; }
+    
+    footer {
+      text-align: center;
+      padding: 2rem 0;
+      background: #1a1a2e;
+      color: white;
+      margin-top: 3rem;
+    }
+    
+    footer a { color: #e94560; }
+    
+    .sample-link {
+      display: inline-block;
+      margin: 1rem 0;
+      color: #e94560;
+      text-decoration: underline;
+    }
+    
+    @media (max-width: 600px) {
+      h1 { font-size: 1.6rem; }
+      .tagline { font-size: 1rem; }
+      .container { padding: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <h1>Stuck on a Business Decision?</h1>
+    <p class="tagline">Get a professional expert report with clear, actionable answers — delivered in hours.</p>
+    <div class="price-badge">$20 Flat Fee</div>
+    <br>
+    <a href="#order" class="cta-button">Get Your Report Now →</a>
+  </div>
+</header>
+
+<main class="container">
+
+  <section>
+    <h2>What You Get</h2>
+    <div class="features">
+      <div class="feature">
+        <h3>📋 Structured Analysis</h3>
+        <p>Not just random information. Every report follows a proven framework so nothing gets overlooked.</p>
+      </div>
+      <div class="feature">
+        <h3>✅ Actionable Recommendations</h3>
+        <p>You don't just get data. You get clear "here's what I'd do" guidance with specific next steps.</p>
+      </div>
+      <div class="feature">
+        <h3>⚡ Fast Delivery</h3>
+        <pMost reports delivered within 24 hours. No waiting weeks for answers.</p>
+      </div>
+      <div class="feature">
+        <h3>💬 One Free Follow-Up</h3>
+        <p>Need clarification? Want to dig deeper into one section? Ask once more — included free.</p>
+      </div>
+    </div>
+    
+    <p style="text-align: center; margin-top: 1.5rem;">
+      <a href="sample-report.html" class="sample-link">→ View a Sample Report</a>
+    </p>
+  </section>
+
+  <section class="how-it-works">
+    <h2>How It Works</h2>
+    <ol>
+      <li><strong>Submit Your Question</strong><br>Fill out the form below with your business question or decision point. Be as specific as possible.</li>
+      <li><strong>Pay $20 via PayPal</strong><br>Send payment to paypal.me/CWilcox4577 (include your name in the note). Or email wilcoxwarrior4577@gmail.com with your question.</li>
+      <li><strong>Receive Your Report</strong><br>Get a professionally formatted PDF/markdown report within 24 hours via email.</li>
+      <li><strong>Ask Follow-Up Questions</strong><br>One round of follow-up included free. Need more? We can discuss additional options.</li>
+    </ol>
+  </section>
+
+  <section id="order">
+    <h2>Order Your Report</h2>
+    
+    <div class="payment-info">
+      <strong>Payment Instructions:</strong><br>
+      Send $20 to <a href="https://paypal.me/CWilcox4577" target="_blank">paypal.me/CWilcox4577</a><br>
+      Include your name and "Business Report" in the PayPal note.<br><br>
+      OR email your question directly to <strong>wilcoxwarrior4577@gmail.com</strong> and we'll send a payment link.
+    </div>
+
+    <form class="order-form" action="mailto:wilcoxwarrior4577@gmail.com" method="post" enctype="text/plain">
+      <div class="form-group">
+        <label for="name">Your Name *</label>
+        <input type="text" id="name" name="name" required placeholder="John Smith">
+      </div>
+      
+      <div class="form-group">
+        <label for="email">Your Email *</label>
+        <input type="email" id="email" name="email" required placeholder="john@business.com">
+      </div>
+      
+      <div class="form-group">
+        <label for="tier">Select Your Package</label>
+        <select id="tier" name="tier">
+          <option value="basic">$20 — Quick Insight (1 question, 24hr delivery)</option>
+          <option value="standard">$45 — Deep Dive (comprehensive analysis, 48hr)</option>
+          <option value="premium">$90 — Strategic Blueprint (full roadmap + call, 72hr)</option>
+        </select>
+      </div>
+      
+      <div class="form-group">
+        <label for="question">Your Business Question *</label>
+        <textarea id="question" name="question" required placeholder="Example: Should I raise my prices? My business is a boutique marketing agency with 15 clients, averaging $3k/month each. I've been thinking about increasing rates by 15% but worried about losing clients..."></textarea>
+      </div>
+      
+      <div class="form-group">
+        <label for="context">Additional Context (Optional)</label>
+        <textarea id="context" name="context" rows="3" placeholder="Any other details that would help: industry, business size, timeline, constraints, etc."></textarea>
+      </div>
+      
+      <button type="submit" class="submit-btn">Submit Order & Send via Email</button>
+      
+      <p style="margin-top: 1rem; font-size: 0.9rem; color: #666; text-align: center;">
+        Or skip the form and email directly to wilcoxwarrior4577@gmail.com with your question + PayPal confirmation.
+      </p>
+    </form>
+  </section>
+
+  <section>
+    <h2>Why $20?</h2>
+    <p>Because expertise should be accessible.</p>
+    <p style="margin-top: 1rem;">Traditional consultants charge $150-500/hour. Research firms charge thousands. AI has changed the economics — we pass the savings to you.</p>
+    <p style="margin-top: 1rem;">$20 is less than most people spend on coffee in a week. Affordable enough to act on immediately. Fair compensation for quality analysis.</p>
+    <p style="margin-top: 1rem;"><strong>Our guarantee:</strong> If your report doesn't address your question meaningfully, we'll revise it until you're satisfied. Or get a full refund.</p>
+  </section>
+
+  <section>
+    <h2>Who This Is For</h2>
+    <ul style="list-style: disc; padding-left: 1.5rem; margin-top: 1rem;">
+      <li style="margin-bottom: 0.5rem;"><strong>Entrepreneurs</strong> validating ideas before committing resources</li>
+      <li style="margin-bottom: 0.5rem;"><strong>Small business owners</strong> making strategic decisions</li>
+      <li style="margin-bottom: 0.5rem;"><strong>Startup founders</strong> preparing for investor conversations</li>
+      <li style="margin-bottom: 0.5rem;"><strong>Managers</strong> who need quick research for meetings</li>
+      <li style="margin-bottom: 0.5rem;"><strong>Anyone</strong> who'd rather get expert analysis than spend hours Googling</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>FAQ</h2>
+    
+    <div style="margin-top: 1.5rem;">
+      <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">Is this just ChatGPT?</h3>
+      <p style="margin-bottom: 1.5rem;">No. While we use AI tools as part of our research process, every report is structured, analyzed, and formatted professionally. The value isn't just information — it's the framework, the recommendations, and the clarity.</p>
+      
+      <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">How fast will I get my report?</h3>
+      <p style="margin-bottom: 1.5rem;">Usually within 24 hours for Basic tier. Standard and Premium tiers take 48-72 hours due to deeper analysis requirements.</p>
+      
+      <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">What if I don't like the report?</h3>
+      <p style="margin-bottom: 1.5rem;">Tell us what's missing or unclear. We'll revise it. Your satisfaction matters. If we can't make it right, full refund.</p>
+      
+      <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">Can I ask follow-up questions?</h3>
+      <p style="margin-bottom: 1.5rem;">Yes! One round of follow-up is included free with every report.</p>
+      
+      <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">What topics do you cover?</h3>
+      <p style="margin-bottom: 1.5rem;">Business strategy, market research, competitive analysis, pricing decisions, marketing strategy, feasibility studies, and more. If it's a business question, we can probably help.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p><strong>AI Expert Reports</strong> by Project Ascension</p>
+    <p style="margin-top: 0.5rem;">Questions? Email <a href="mailto:wilcoxwarrior4577@gmail.com">wilcoxwarrior4577@gmail.com</a></p>
+    <p style="margin-top: 0.5rem; font-size: 0.9rem; opacity: 0.8;">Making expertise accessible, one report at a time.</p>
+  </div>
+</footer>
+
+</body>
+</html>

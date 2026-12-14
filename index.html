@@ -1,313 +1,343 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kalos — Websites that are beautiful and good</title>
-  <meta name="description" content="Kalos designs and builds websites for small businesses, connects the apps they already use, and sets up their SEO. Beautiful and good." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Expert Reports — Clear Business Answers in Hours</title>
+  <meta name="description" content="Get professional business analysis reports on any topic for $20. Fast delivery, actionable recommendations, no subscriptions.">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #fafafa;
+    }
+    
+    .container { max-width: 800px; margin: 0 auto; padding: 2rem 1.5rem; }
+    
+    header {
+      text-align: center;
+      padding: 3rem 0 2rem;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      color: white;
+    }
+    
+    h1 { font-size: 2.2rem; margin-bottom: 0.5rem; font-weight: 700; }
+    .tagline { font-size: 1.2rem; opacity: 0.9; margin-bottom: 1.5rem; }
+    
+    .price-badge {
+      display: inline-block;
+      background: #e94560;
+      color: white;
+      padding: 0.5rem 1.5rem;
+      border-radius: 50px;
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin: 1rem 0;
+    }
+    
+    .cta-button {
+      display: inline-block;
+      background: #e94560;
+      color: white;
+      padding: 1rem 2.5rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1.1rem;
+      font-weight: 600;
+      transition: transform 0.2s, box-shadow 0.2s;
+      margin-top: 1rem;
+    }
+    
+    .cta-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(233, 69, 96, 0.4);
+    }
+    
+    section { padding: 3rem 0; }
+    
+    h2 { font-size: 1.8rem; margin-bottom: 1.5rem; color: #1a1a2e; }
+    
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin: 2rem 0;
+    }
+    
+    .feature {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    
+    .feature h3 { font-size: 1.1rem; margin-bottom: 0.5rem; color: #e94560; }
+    
+    .how-it-works ol {
+      counter-reset: step;
+      list-style: none;
+      padding-left: 0;
+    }
+    
+    .how-it-works li {
+      position: relative;
+      padding-left: 3rem;
+      margin-bottom: 1.5rem;
+    }
+    
+    .how-it-works li::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 2rem;
+      height: 2rem;
+      background: #1a1a2e;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+    }
+    
+    .order-form {
+      background: white;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+      margin: 2rem 0;
+    }
+    
+    .form-group { margin-bottom: 1.5rem; }
+    
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      color: #1a1a2e;
+    }
+    
+    input[type="text"],
+    input[type="email"],
+    textarea,
+    select {
+      width: 100%;
+      padding: 0.75rem;
+      border: 2px solid #e0e0e0;
+      border-radius: 6px;
+      font-size: 1rem;
+      font-family: inherit;
+      transition: border-color 0.2s;
+    }
+    
+    input:focus, textarea:focus, select:focus {
+      outline: none;
+      border-color: #e94560;
+    }
+    
+    textarea { resize: vertical; min-height: 120px; }
+    
+    .submit-btn {
+      width: 100%;
+      padding: 1rem;
+      background: #e94560;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    
+    .submit-btn:hover { background: #d63652; }
+    
+    .payment-info {
+      background: #f0f7ff;
+      padding: 1.5rem;
+      border-radius: 8px;
+      margin: 1.5rem 0;
+      border-left: 4px solid #1a1a2e;
+    }
+    
+    .payment-info strong { color: #1a1a2e; }
+    
+    footer {
+      text-align: center;
+      padding: 2rem 0;
+      background: #1a1a2e;
+      color: white;
+      margin-top: 3rem;
+    }
+    
+    footer a { color: #e94560; }
+    
+    .sample-link {
+      display: inline-block;
+      margin: 1rem 0;
+      color: #e94560;
+      text-decoration: underline;
+    }
+    
+    @media (max-width: 600px) {
+      h1 { font-size: 1.6rem; }
+      .tagline { font-size: 1rem; }
+      .container { padding: 1rem; }
+    }
+  </style>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="container nav">
-      <a class="brand" href="index.html" aria-label="Kalos home">
-        <!-- Seal logo: clay, round. Never placed on Juniper. -->
-        <svg class="seal" viewBox="0 0 64 64" role="img" aria-hidden="true" focusable="false">
-          <circle cx="32" cy="32" r="31" fill="#B5643C"/>
-          <circle cx="32" cy="32" r="26" fill="none" stroke="#F8F4EC" stroke-width="1.5" stroke-dasharray="2 3"/>
-          <text x="32" y="39" text-anchor="middle" font-family="Gloock, Georgia, serif" font-size="20" fill="#F8F4EC">K</text>
-        </svg>
-        Kalos
-      </a>
-      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
-      <ul id="nav-menu" class="nav-links">
-        <li><a href="index.html" aria-current="page">Home</a></li>
-        <li><a href="work.html">Work</a></li>
-        <li><a href="services.html">Services &amp; Pricing</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-      <a class="btn nav-cta" href="contact.html#book">Book a call</a>
-    </div>
-  </header>
+<header>
+  <div class="container">
+    <h1>Stuck on a Business Decision?</h1>
+    <p class="tagline">Get a professional expert report with clear, actionable answers — delivered in hours.</p>
+    <div class="price-badge">$20 Flat Fee</div>
+    <br>
+    <a href="#order" class="cta-button">Get Your Report Now →</a>
+  </div>
+</header>
 
-  <main id="main">
+<main class="container">
 
-    <!-- 1. Hero -->
-    <section class="section">
-      <div class="container">
-        <h1>Websites that are beautiful and good.</h1>
-        <p class="lede">Kalos is a small studio. We design and build your site, connect the apps you already use, and set up SEO so customers find you.</p>
-        <div class="cta-row">
-          <a class="btn" href="contact.html#book">Book a call</a>
-          <a class="link-quiet" href="services.html#packages">See pricing</a>
-        </div>
+  <section>
+    <h2>What You Get</h2>
+    <div class="features">
+      <div class="feature">
+        <h3>📋 Structured Analysis</h3>
+        <p>Not just random information. Every report follows a proven framework so nothing gets overlooked.</p>
       </div>
-    </section>
-
-    <!-- 2. Work — arch frames, placeholders -->
-    <section class="section section--sand">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="kicker">Work</span>
-          <h2>Sites we’ve built.</h2>
-        </div>
-        <div class="work-grid">
-          <figure class="work-item reveal">
-            <div class="arch arch--placeholder"><span>Client site — placeholder</span></div>
-            <figcaption>
-              <div class="work-name">Bloom &amp; Stem</div>
-              <div class="work-type">Florist · website + booking</div>
-            </figcaption>
-          </figure>
-          <figure class="work-item reveal">
-            <div class="arch arch--placeholder"><span>Client site — placeholder</span></div>
-            <figcaption>
-              <div class="work-name">Northside Dental</div>
-              <div class="work-type">Clinic · website + SEO</div>
-            </figcaption>
-          </figure>
-          <figure class="work-item reveal">
-            <div class="arch arch--placeholder"><span>Client site — placeholder</span></div>
-            <figcaption>
-              <div class="work-name">The Copper Kettle</div>
-              <div class="work-type">Café · website + payments</div>
-            </figcaption>
-          </figure>
-        </div>
-        <p class="mt-2"><a class="link-quiet" href="work.html">See all work</a></p>
+      <div class="feature">
+        <h3>✅ Actionable Recommendations</h3>
+        <p>You don't just get data. You get clear "here's what I'd do" guidance with specific next steps.</p>
       </div>
-    </section>
-
-    <!-- 3. What we do -->
-    <section class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="kicker">What we do</span>
-          <h2>Three things, done well.</h2>
-        </div>
-        <div class="three-col">
-          <div class="col reveal">
-            <h3>Web design</h3>
-            <p>A site that looks great and is easy to use on any device.</p>
-          </div>
-          <div class="col reveal">
-            <h3>App integrations</h3>
-            <p>Booking, payments, email signup — your tools, connected.</p>
-          </div>
-          <div class="col reveal">
-            <h3>SEO setup</h3>
-            <p>Set up properly so customers can find you first.</p>
-          </div>
-        </div>
+      <div class="feature">
+        <h3>⚡ Fast Delivery</h3>
+        <pMost reports delivered within 24 hours. No waiting weeks for answers.</p>
       </div>
-    </section>
-
-    <!-- 4. Packages -->
-    <section class="section section--sand" id="packages">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="kicker">Packages</span>
-          <h2>Fixed prices. Fixed quotes.</h2>
-        </div>
-        <div class="packages">
-          <article class="package reveal">
-            <h3>Essential</h3>
-            <div>
-              <div class="price">$900</div>
-              <div class="regular"><s>Regular price $1,500</s></div>
-            </div>
-            <ul>
-              <li>Up to 5 pages</li>
-              <li>Up to 2 app integrations</li>
-              <li>SEO setup included</li>
-            </ul>
-            <a class="btn btn--outline" href="contact.html#book">Book a call</a>
-          </article>
-          <article class="package package--popular reveal">
-            <span class="badge">Most popular</span>
-            <h3>Growth</h3>
-            <div>
-              <div class="price">$1,800</div>
-              <div class="regular"><s>Regular price $3,500</s></div>
-            </div>
-            <ul>
-              <li>Up to 12 pages</li>
-              <li>Up to 4 app integrations</li>
-              <li>SEO setup included</li>
-            </ul>
-            <a class="btn" href="contact.html#book">Book a call</a>
-          </article>
-          <article class="package reveal">
-            <h3>Signature</h3>
-            <div>
-              <div class="price">from $3,500</div>
-              <div class="regular"><s>Regular price from $7,000</s></div>
-            </div>
-            <ul>
-              <li>Custom scope and pages</li>
-              <li>Integrations as needed</li>
-              <li>SEO setup included</li>
-            </ul>
-            <a class="btn btn--outline" href="contact.html#quote">Request a quote</a>
-          </article>
-        </div>
-        <p class="fineprint reveal">Founding rates are for our first 5 clients, in exchange for a review and a portfolio feature. After that, prices go up to the regular rate.</p>
-      </div>
-    </section>
-
-    <!-- 5. Plain reports -->
-    <section class="section">
-      <div class="container">
-        <div class="stack reveal" style="max-width:46rem;">
-          <span class="kicker">Plain reports</span>
-          <h2>You’ll always know what changed.</h2>
-          <p class="statement">Every project and every care plan comes with a report of what we did, in plain words. No jargon, no add-ons.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. Our promises -->
-    <section class="section section--sand">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="kicker">Our promises</span>
-          <h2>Easy to work with.</h2>
-        </div>
-        <div class="promises">
-          <div class="promise reveal">
-            <h3>Fixed quotes</h3>
-            <p>You know the price before we start. It doesn’t move.</p>
-          </div>
-          <div class="promise reveal">
-            <h3>You own everything</h3>
-            <p>Your domain, your content, your accounts. All yours.</p>
-          </div>
-          <div class="promise reveal">
-            <h3>No lock-in</h3>
-            <p>Leave whenever you like. We’ll hand everything over.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. Care plans -->
-    <section class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="kicker">Care plans</span>
-          <h2>We keep it running.</h2>
-          <p class="lede">Optional monthly care. Every plan includes a plain report of what changed.</p>
-        </div>
-        <div class="care">
-          <div class="item reveal">
-            <h3>Care</h3>
-            <div class="price">$40<span class="per">/mo</span></div>
-            <p>Updates, backups, and monitoring.</p>
-          </div>
-          <div class="item reveal">
-            <h3>Care + edits</h3>
-            <div class="price">$100<span class="per">/mo</span></div>
-            <p>Care, plus small content edits when you need them.</p>
-          </div>
-          <div class="item reveal">
-            <h3>Local SEO</h3>
-            <div class="price">$250<span class="per">/mo</span></div>
-            <p>Ongoing local search and Google Business care.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 8. FAQ -->
-    <section class="section section--sand">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="kicker">FAQ</span>
-          <h2>Quick answers.</h2>
-        </div>
-        <div class="faq reveal">
-          <details>
-            <summary>How long does a site take?</summary>
-            <p>Most sites launch in 3–5 weeks, depending on scope. You’ll get a date in your fixed quote.</p>
-          </details>
-          <details>
-            <summary>What do I need to provide?</summary>
-            <p>Your logo, any photos you have, and a few words about your business. We’ll guide you through the rest.</p>
-          </details>
-          <details>
-            <summary>What if I want to leave?</summary>
-            <p>No problem. You own everything, and we hand over all files and access. No lock-in, ever.</p>
-          </details>
-          <details>
-            <summary>Who hosts the site?</summary>
-            <p>You do — in your own account. We set it up for you, but it’s always yours to keep or move.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- 9. Closing CTA band (Juniper) + footer -->
-    <section class="section section--ink cta-band">
-      <div class="container reveal">
-        <h2>Let’s build something beautiful and good.</h2>
-        <p>A free intro call. No pressure, no jargon.</p>
-        <a class="btn btn--linen" href="contact.html#book">Book a call</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div>
-        <div class="footer-brand">
-          <svg class="seal seal--lg" viewBox="0 0 64 64" role="img" aria-label="Kalos seal" focusable="false">
-            <circle cx="32" cy="32" r="31" fill="#B5643C"/>
-            <circle cx="32" cy="32" r="26" fill="none" stroke="#F8F4EC" stroke-width="1.5" stroke-dasharray="2 3"/>
-            <text x="32" y="39" text-anchor="middle" font-family="Gloock, Georgia, serif" font-size="20" fill="#F8F4EC">K</text>
-          </svg>
-          Kalos
-        </div>
-        <p style="margin-top:1rem;">Beautiful and good. A small web studio for small businesses.</p>
-        <p style="margin-top:1rem;"><a href="mailto:hello@kalos.studio">hello@kalos.studio</a></p>
-      </div>
-      <nav aria-label="Footer">
-        <ul class="footer-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="work.html">Work</a></li>
-          <li><a href="services.html">Services &amp; Pricing</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
-      <div>
-        <h3 style="font-size:1.2rem; margin-bottom:1rem;">Say hello</h3>
-        <form data-demo novalidate>
-          <label>Your name
-            <input type="text" name="name" autocomplete="name" required />
-          </label>
-          <label>Email
-            <input type="email" name="email" autocomplete="email" required />
-          </label>
-          <label>Message
-            <textarea name="message" rows="3" required></textarea>
-          </label>
-          <button class="btn btn--linen" type="submit">Send</button>
-          <p class="form-status" role="status" aria-live="polite"></p>
-        </form>
+      <div class="feature">
+        <h3>💬 One Free Follow-Up</h3>
+        <p>Need clarification? Want to dig deeper into one section? Ask once more — included free.</p>
       </div>
     </div>
-    <div class="container footer-meta">
-      <span>© 2026 Kalos Studio</span>
-      <span>Beautiful and good.</span>
-    </div>
-  </footer>
+    
+    <p style="text-align: center; margin-top: 1.5rem;">
+      <a href="sample-report.html" class="sample-link">→ View a Sample Report</a>
+    </p>
+  </section>
 
-  <script src="js/main.js"></script>
+  <section class="how-it-works">
+    <h2>How It Works</h2>
+    <ol>
+      <li><strong>Submit Your Question</strong><br>Fill out the form below with your business question or decision point. Be as specific as possible.</li>
+      <li><strong>Pay $20 via PayPal</strong><br>Send payment to paypal.me/CWilcox4577 (include your name in the note). Or email wilcoxwarrior4577@gmail.com with your question.</li>
+      <li><strong>Receive Your Report</strong><br>Get a professionally formatted PDF/markdown report within 24 hours via email.</li>
+      <li><strong>Ask Follow-Up Questions</strong><br>One round of follow-up included free. Need more? We can discuss additional options.</li>
+    </ol>
+  </section>
+
+  <section id="order">
+    <h2>Order Your Report</h2>
+    
+    <div class="payment-info">
+      <strong>Payment Instructions:</strong><br>
+      Send $20 to <a href="https://paypal.me/CWilcox4577" target="_blank">paypal.me/CWilcox4577</a><br>
+      Include your name and "Business Report" in the PayPal note.<br><br>
+      OR email your question directly to <strong>wilcoxwarrior4577@gmail.com</strong> and we'll send a payment link.
+    </div>
+
+    <form class="order-form" action="mailto:wilcoxwarrior4577@gmail.com" method="post" enctype="text/plain">
+      <div class="form-group">
+        <label for="name">Your Name *</label>
+        <input type="text" id="name" name="name" required placeholder="John Smith">
+      </div>
+      
+      <div class="form-group">
+        <label for="email">Your Email *</label>
+        <input type="email" id="email" name="email" required placeholder="john@business.com">
+      </div>
+      
+      <div class="form-group">
+        <label for="tier">Select Your Package</label>
+        <select id="tier" name="tier">
+          <option value="basic">$20 — Quick Insight (1 question, 24hr delivery)</option>
+          <option value="standard">$45 — Deep Dive (comprehensive analysis, 48hr)</option>
+          <option value="premium">$90 — Strategic Blueprint (full roadmap + call, 72hr)</option>
+        </select>
+      </div>
+      
+      <div class="form-group">
+        <label for="question">Your Business Question *</label>
+        <textarea id="question" name="question" required placeholder="Example: Should I raise my prices? My business is a boutique marketing agency with 15 clients, averaging $3k/month each. I've been thinking about increasing rates by 15% but worried about losing clients..."></textarea>
+      </div>
+      
+      <div class="form-group">
+        <label for="context">Additional Context (Optional)</label>
+        <textarea id="context" name="context" rows="3" placeholder="Any other details that would help: industry, business size, timeline, constraints, etc."></textarea>
+      </div>
+      
+      <button type="submit" class="submit-btn">Submit Order & Send via Email</button>
+      
+      <p style="margin-top: 1rem; font-size: 0.9rem; color: #666; text-align: center;">
+        Or skip the form and email directly to wilcoxwarrior4577@gmail.com with your question + PayPal confirmation.
+      </p>
+    </form>
+  </section>
+
+  <section>
+    <h2>Why $20?</h2>
+    <p>Because expertise should be accessible.</p>
+    <p style="margin-top: 1rem;">Traditional consultants charge $150-500/hour. Research firms charge thousands. AI has changed the economics — we pass the savings to you.</p>
+    <p style="margin-top: 1rem;">$20 is less than most people spend on coffee in a week. Affordable enough to act on immediately. Fair compensation for quality analysis.</p>
+    <p style="margin-top: 1rem;"><strong>Our guarantee:</strong> If your report doesn't address your question meaningfully, we'll revise it until you're satisfied. Or get a full refund.</p>
+  </section>
+
+  <section>
+    <h2>Who This Is For</h2>
+    <ul style="list-style: disc; padding-left: 1.5rem; margin-top: 1rem;">
+      <li style="margin-bottom: 0.5rem;"><strong>Entrepreneurs</strong> validating ideas before committing resources</li>
+      <li style="margin-bottom: 0.5rem;"><strong>Small business owners</strong> making strategic decisions</li>
+      <li style="margin-bottom: 0.5rem;"><strong>Startup founders</strong> preparing for investor conversations</li>
+      <li style="margin-bottom: 0.5rem;"><strong>Managers</strong> who need quick research for meetings</li>
+      <li style="margin-bottom: 0.5rem;"><strong>Anyone</strong> who'd rather get expert analysis than spend hours Googling</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>FAQ</h2>
+    
+    <div style="margin-top: 1.5rem;">
+      <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">Is this just ChatGPT?</h3>
+      <p style="margin-bottom: 1.5rem;">No. While we use AI tools as part of our research process, every report is structured, analyzed, and formatted professionally. The value isn't just information — it's the framework, the recommendations, and the clarity.</p>
+      
+      <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">How fast will I get my report?</h3>
+      <p style="margin-bottom: 1.5rem;">Usually within 24 hours for Basic tier. Standard and Premium tiers take 48-72 hours due to deeper analysis requirements.</p>
+      
+      <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">What if I don't like the report?</h3>
+      <p style="margin-bottom: 1.5rem;">Tell us what's missing or unclear. We'll revise it. Your satisfaction matters. If we can't make it right, full refund.</p>
+      
+      <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">Can I ask follow-up questions?</h3>
+      <p style="margin-bottom: 1.5rem;">Yes! One round of follow-up is included free with every report.</p>
+      
+      <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">What topics do you cover?</h3>
+      <p style="margin-bottom: 1.5rem;">Business strategy, market research, competitive analysis, pricing decisions, marketing strategy, feasibility studies, and more. If it's a business question, we can probably help.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p><strong>AI Expert Reports</strong> by Project Ascension</p>
+    <p style="margin-top: 0.5rem;">Questions? Email <a href="mailto:wilcoxwarrior4577@gmail.com">wilcoxwarrior4577@gmail.com</a></p>
+    <p style="margin-top: 0.5rem; font-size: 0.9rem; opacity: 0.8;">Making expertise accessible, one report at a time.</p>
+  </div>
+</footer>
+
 </body>
 </html>
