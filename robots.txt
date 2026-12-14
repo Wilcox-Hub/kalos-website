@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wilcox-hub.github.io/kalos-website/sitemap.xml
